@@ -81,8 +81,6 @@ Chinese documentation below. — 中文说明见下。
 
 录像回放的 8 倍快进靠“同一帧内连续多次 update”实现，因此节流规则是：**每帧第一次 update 走节流，同帧第 2 次及以后一律放行**。
 
-更完整的逆向记录、失败方案与地址推导过程见 [`docs/REVERSE_ENGINEERING_zh.md`](docs/REVERSE_ENGINEERING_zh.md)。
-
 ## 5. 已知限制
 
 - **只支持上面那一份 exe**。游戏每次更新都要重新适配（RVA 会变）。
