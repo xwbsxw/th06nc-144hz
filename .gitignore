@@ -1,0 +1,12 @@
+﻿# build output
+/dxgi.dll
+/build/
+*.o
+*.obj
+
+
+# editor / OS
+.vscode/
+*.user
+Thumbs.db
+
